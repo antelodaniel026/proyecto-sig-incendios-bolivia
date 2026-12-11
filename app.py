@@ -12,8 +12,8 @@ st.markdown("Identificación de municipios críticos según frecuencia de focos 
 
 @st.cache_data
 def cargar_datos():
-    gdf = gpd.read_file("salida/riesgo_municipal.geojson")
-    focos = gpd.read_file("datos/Focos_Calor_Oct_Dic_2020.shp").to_crs("EPSG:4326")
+    gdf = gpd.read_file("riesgo_municipal.geojson")
+    focos = gpd.read_file("Focos_Calor_Oct_Dic_2020.shp").to_crs("EPSG:4326")
     return gdf, focos
 
 gdf, focos = cargar_datos()
